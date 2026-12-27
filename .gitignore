@@ -27,3 +27,9 @@ dist
 .vercel
 .env*
 !.env.example
+.env
+.env.local
+ipfs-upload.config.json
+packages/nextjs/out
+packages/nextjs/.next
+deployment-context.txt
