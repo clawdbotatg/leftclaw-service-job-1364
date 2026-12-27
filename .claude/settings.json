@@ -1,0 +1,19 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {"type": "command", "command": "bash \"$CLAUDE_PROJECT_DIR/scripts/collect-context.sh\" >/dev/null 2>&1 || true"}
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {"type": "command", "command": "bash \"$CLAUDE_PROJECT_DIR/scripts/collect-context.sh\" >/dev/null 2>&1 || true"}
+        ]
+      }
+    ]
+  }
+}
